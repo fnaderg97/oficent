@@ -1,0 +1,84 @@
+{
+  "nav": {
+    "tool": "Pruébalo gratis",
+    "tagline": "Inteligencia de ubicación de oficinas"
+  },
+  "hero": {
+    "eyebrow": "Inteligencia de Ubicación de Oficinas",
+    "headline": "Encuentra la oficina en la que todo tu equipo está de acuerdo.",
+    "subtext": "Sube las direcciones de tu equipo. Oficent calcula el centro de gravedad geográfico, muestra las zonas de traslado y puntúa las ubicaciones candidatas — para que tu próxima oficina funcione para todos.",
+    "cta": "Encuentra tu centro →",
+    "badge": "Gratis · Sin cuenta necesaria"
+  },
+  "how": {
+    "title": "Cómo funciona",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Sube tu equipo",
+        "body": "Sube un CSV con las direcciones de hogar de tus empleados. Geocodificamos todo al instante — sin mapeo manual."
+      },
+      {
+        "number": "02",
+        "title": "Ve el centro de gravedad",
+        "body": "Oficent calcula el centro geográfico óptimo que minimiza el traslado promedio de todo tu equipo."
+      },
+      {
+        "number": "03",
+        "title": "Analiza oficinas candidatas",
+        "body": "Ingresa cualquier dirección de oficina y ve la zona de 30 min de traslado, transporte cercano y una puntuación de idoneidad."
+      }
+    ]
+  },
+  "tool": {
+    "title": "Encuentra tu centro de gravedad de oficina",
+    "subtitle": "Sube un CSV de direcciones de empleados o agrégalas manualmente.",
+    "uploadLabel": "Subir CSV de empleados",
+    "uploadHint": "Una dirección por fila. Se usa la columna llamada \"address\" o la primera columna.",
+    "dropzone": "Suelta el CSV aquí o haz clic para buscar",
+    "orManual": "o agrega direcciones manualmente",
+    "addressPlaceholder": "Ingresa la dirección de un empleado…",
+    "addAddress": "Agregar",
+    "employees": "empleados",
+    "employee": "empleado",
+    "geocoding": "Geocodificando direcciones…",
+    "calculateBtn": "Calcular centro de gravedad",
+    "calculating": "Calculando…",
+    "resultTitle": "Centro de gravedad",
+    "resultSubtitle": "Este es el punto óptimo que minimiza el traslado promedio de tu equipo.",
+    "analyzeTitle": "Analizar una oficina candidata",
+    "analyzePlaceholder": "Ingresa la dirección de una oficina candidata…",
+    "analyzeBtn": "Analizar",
+    "analyzing": "Analizando…",
+    "avgCommute": "Traslado prom. desde el centro",
+    "isochroneLabel": "Zona de traslado de 30 min",
+    "scoreTitle": "Puntuación de Oficina",
+    "transit": "Acceso a Transporte",
+    "amenities": "Amenidades para Empleados",
+    "walkability": "Caminabilidad",
+    "clearAll": "Limpiar todo",
+    "errorGeocode": "No se pudo geocodificar esta dirección. Intenta con una dirección más específica.",
+    "errorGeneric": "Algo salió mal. Por favor intenta de nuevo.",
+    "teamCoverage": "de tu equipo en 30 min",
+    "km": "km del centro",
+    "mode": {
+      "label": "Modo de traslado",
+      "driving": "Auto",
+      "transit": "Transporte público",
+      "walking": "A pie",
+      "cycling": "Bicicleta"
+    },
+    "legend": {
+      "employees": "Empleados",
+      "center": "Centro de gravedad",
+      "office": "Oficina candidata",
+      "isochrone": "Zona de 30 min"
+    },
+    "downloadReport": "Descargar reporte",
+    "shareLink": "Copiar enlace"
+  },
+  "footer": {
+    "copyright": "© {year} Oficent. Todos los derechos reservados.",
+    "tagline": "Inteligencia de Ubicación de Oficinas"
+  }
+}

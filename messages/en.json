@@ -1,0 +1,84 @@
+{
+  "nav": {
+    "tool": "Try it free",
+    "tagline": "Office location intelligence"
+  },
+  "hero": {
+    "eyebrow": "Office Location Intelligence",
+    "headline": "Find the office your whole team agrees on.",
+    "subtext": "Upload your team's addresses. Oficent calculates the geographic center of gravity, shows commute zones, and scores candidate locations — so your next office actually works for everyone.",
+    "cta": "Find your center →",
+    "badge": "Free · No account needed"
+  },
+  "how": {
+    "title": "How it works",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Upload your team",
+        "body": "Upload a CSV with your employees' home addresses. We geocode everything instantly — no manual mapping required."
+      },
+      {
+        "number": "02",
+        "title": "See the center of gravity",
+        "body": "Oficent calculates the optimal geographic center that minimizes average commute for your entire team."
+      },
+      {
+        "number": "03",
+        "title": "Analyze candidate offices",
+        "body": "Enter any office address and see the 30-min commute zone, nearby transit, and an office suitability score."
+      }
+    ]
+  },
+  "tool": {
+    "title": "Find your office center of gravity",
+    "subtitle": "Upload a CSV of employee addresses or add them manually.",
+    "uploadLabel": "Upload employee CSV",
+    "uploadHint": "One address per row. Column named \"address\" or first column used.",
+    "dropzone": "Drop CSV here or click to browse",
+    "orManual": "or add addresses manually",
+    "addressPlaceholder": "Enter an employee address…",
+    "addAddress": "Add",
+    "employees": "employees",
+    "employee": "employee",
+    "geocoding": "Geocoding addresses…",
+    "calculateBtn": "Calculate center of gravity",
+    "calculating": "Calculating…",
+    "resultTitle": "Center of gravity",
+    "resultSubtitle": "This is the optimal point that minimizes average commute for your team.",
+    "analyzeTitle": "Analyze a candidate office",
+    "analyzePlaceholder": "Enter a candidate office address…",
+    "analyzeBtn": "Analyze",
+    "analyzing": "Analyzing…",
+    "avgCommute": "Avg. commute from center",
+    "isochroneLabel": "30-min commute zone",
+    "scoreTitle": "Office Score",
+    "transit": "Transit Access",
+    "amenities": "Employee Amenities",
+    "walkability": "Walkability",
+    "clearAll": "Clear all",
+    "errorGeocode": "Could not geocode this address. Try a more specific address.",
+    "errorGeneric": "Something went wrong. Please try again.",
+    "teamCoverage": "of your team within 30 min",
+    "km": "km from center",
+    "mode": {
+      "label": "Commute mode",
+      "driving": "Driving",
+      "transit": "Transit",
+      "walking": "Walking",
+      "cycling": "Cycling"
+    },
+    "legend": {
+      "employees": "Employees",
+      "center": "Center of gravity",
+      "office": "Candidate office",
+      "isochrone": "30-min zone"
+    },
+    "downloadReport": "Download report",
+    "shareLink": "Copy link"
+  },
+  "footer": {
+    "copyright": "© {year} Oficent. All rights reserved.",
+    "tagline": "Office Location Intelligence"
+  }
+}
